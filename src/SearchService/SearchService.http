@@ -1,0 +1,10 @@
+# Base address for the Search Service
+@SearchService_HostAddress = http://localhost:5255
+
+# GET request to test the weather forecast endpoint
+GET {{SearchService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+

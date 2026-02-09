@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "KtnsJa8PRFg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\miche\\Documents\\code\\dotnet\\Carsties\\src\\AuctionService\\AuctionService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\miche\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\miche\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

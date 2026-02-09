@@ -1,0 +1,20 @@
+<!-- Project SDK: Defines that this is an ASP.NET Core web project -->
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <!-- .NET version targeted by the project (specifically .NET 10) -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Disables strict null check verification (Nullable) -->
+    <Nullable>disable</Nullable>
+    <!-- Enables implicit use of common namespaces (like System, System.Linq, etc.) -->
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Http.Polly" Version="10.0.2" />
+    <PackageReference Include="MongoDB.Entities" Version="24.1.1" />
+  </ItemGroup>
+</Project>
+
+
