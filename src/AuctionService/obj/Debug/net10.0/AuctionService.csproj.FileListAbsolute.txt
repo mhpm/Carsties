@@ -31,3 +31,17 @@ C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\obj\Debug\net10
 C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\obj\Debug\net10.0\AuctionService.pdb
 C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\obj\Debug\net10.0\AuctionService.genruntimeconfig.cache
 C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\obj\Debug\net10.0\ref\AuctionService.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\obj\Debug\net10.0\AuctionService.sourcelink.json
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\MassTransit.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\MassTransit.Abstractions.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\MassTransit.RabbitMqTransport.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\Npgsql.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\Contracts.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\Contracts.pdb
+C:\Users\miche\Documents\code\dotnet\Carsties\src\AuctionService\bin\Debug\net10.0\MassTransit.EntityFrameworkCoreIntegration.dll

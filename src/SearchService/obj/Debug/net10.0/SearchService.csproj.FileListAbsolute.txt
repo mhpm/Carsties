@@ -44,3 +44,10 @@ C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.
 C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\Microsoft.Extensions.Http.Polly.dll
 C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\Polly.dll
 C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\Polly.Extensions.Http.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\obj\Debug\net10.0\SearchService.sourcelink.json
+C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\MassTransit.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\MassTransit.Abstractions.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\MassTransit.RabbitMqTransport.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\RabbitMQ.Client.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\Contracts.dll
+C:\Users\miche\Documents\code\dotnet\Carsties\src\SearchService\bin\Debug\net10.0\Contracts.pdb
